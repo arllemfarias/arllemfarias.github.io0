@@ -17,17 +17,17 @@ title: "Home"
   </div>
 
   <section class="hero">
-    <img class="profile-photo" src="/assets/images/default-profile.png" alt="Generic profile placeholder portrait">
+    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
     <div class="hero-copy">
       <h1>Arllem Farias</h1>
-      <p class="role">Electrical Engineer | PhD Researcher</p>
+      <p class="role">Computer Engineer | PhD Student</p>
       <p class="keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
       <p class="summary">Academic portfolio, research projects and technical resources.</p>
       <div class="tags">
-        <a class="tag blue" href="/en/research/">Research</a>
-        <a class="tag green" href="/en/projects/">Projects</a>
-		<a class="tag cyan" href="/en/oi/">Oi</a>
-        <a class="tag gray" href="/en/templates/">Open Resources</a>
+		<span class="tag blue">MATLAB/Simulink</span>
+        <span class="tag green">Python</span>
+        <span class="tag cyan">C/C++</span>
+        <span class="tag gray">LaTeX</span>
       </div>
     </div>
   </section>
