@@ -21,10 +21,10 @@ title: "Home"
 		<p class="hero-keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
 		<p class="hero-summary">Academic portfolio, research projects and technical resources.</p>
 		<div class="hero-tags">
-		  <span class="tag tag-blue">MATLAB/Simulink</span>
-		  <span class="tag tag-green">Python</span>
-		  <span class="tag tag-cyan">C/C++</span>
-		  <span class="tag tag-gray">LaTeX</span>
+		  <a class="tag tag-blue">MATLAB/Simulink</a>
+		  <a class="tag tag-green">Python</a>
+		  <a class="tag tag-cyan">C/C++</a>
+		  <a class="tag tag-gray">LaTeX</a>
 		</div>
 	  </div>
 	</section>
