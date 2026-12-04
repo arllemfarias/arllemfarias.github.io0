@@ -22,7 +22,7 @@ a{color:inherit;text-decoration:none}
 .tag-blue{background:#123e79;color:#8ec4ff}
 .tag-green{background:#124b36;color:#45d99b}
 .tag-gray{background:#405168;color:#fff}
-.tag-cyan{background:#008080;color:#fff}
+.tag-cyan{background:#005f5f;color:#7ffdfd}
 .quick-links{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;row-gap:19px;padding:17px 9px 18px}
 .quick-card{display:block;min-width:0}
 .quick-icon{display:block;height:24px;line-height:0;color:#101820}
