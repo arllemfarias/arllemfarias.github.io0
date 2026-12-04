@@ -23,7 +23,7 @@ title: "Home"
       <div class="tags">
 	    <a class="tag blue">MATLAB/Simulink</a>
 		<a class="tag green">Python</a>
-		<a class="tag cyan">C/C++</a>
+		<a class="tag red">C/C++</a>
 		<a class="tag gray">LaTeX</a>
 		<!--
         <a class="tag blue" href="/en/research/">Research</a>
