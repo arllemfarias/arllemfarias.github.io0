@@ -50,6 +50,9 @@ a{text-decoration:none;color:inherit}
 </style>
 </head>
 <body><div class="shell">
+{% unless page.url == '/en/' or page.url == '/pt/' %}
+  {% include inner-header.html %}
+{% endunless %}
 {{ content }}
 <footer class="footer">© {{ site.time | date: "%Y" }} Arllem Farias · <a href="https://github.com/arllemfarias">GitHub</a> · <a href="https://orcid.org/">ORCID</a> · <a href="https://scholar.google.com/">Google Scholar</a> · <a href="https://www.linkedin.com/">LinkedIn</a></footer>
 </div></body></html>

@@ -1,0 +1,22 @@
+<header class="top inner-top">
+  <div class="nav">
+    {% assign lang = page.lang | default: "en" %}
+    {% if lang == "pt" %}
+      <a class="brand" href="{{ '/pt/' | relative_url }}">ARLLEM FARIAS</a>
+      <nav class="navlinks" aria-label="Navegação principal">
+        <a href="{{ '/pt/' | relative_url }}">Início</a>
+        <a href="{{ '/pt/research/' | relative_url }}">Pesquisa</a>
+        <a href="{{ '/pt/templates/' | relative_url }}">Recursos</a>
+        <span class="lang"><a href="{{ page.url | replace_first: '/pt/', '/en/' | relative_url }}">EN</a> / <a href="{{ page.url | relative_url }}">PT</a></span>
+      </nav>
+    {% else %}
+      <a class="brand" href="{{ '/en/' | relative_url }}">ARLLEM FARIAS</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="{{ '/en/' | relative_url }}">Home</a>
+        <a href="{{ '/en/research/' | relative_url }}">Research</a>
+        <a href="{{ '/en/templates/' | relative_url }}">Resources</a>
+        <span class="lang"><a href="{{ page.url | relative_url }}">EN</a> / <a href="{{ page.url | replace_first: '/en/', '/pt/' | relative_url }}">PT</a></span>
+      </nav>
+    {% endif %}
+  </div>
+</header>
