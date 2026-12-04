@@ -1,5 +1,5 @@
 ---
-title: "Example project"
+title: "Example project 02 [EN]"
 lang: en
 summary: "A starting point for documenting an engineering project."
 category: "Engineering"
