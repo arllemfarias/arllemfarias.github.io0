@@ -33,7 +33,7 @@ title: "Início"
   </section>
 </header>
 
-<main class="cards">
+<main class="cards" markdown="1">
 
   <!-- About: https://lucide.dev/icons/user-round -->
   <a class="card" href="/pt/about/">
