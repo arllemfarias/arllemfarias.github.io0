@@ -3,51 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }} · Arllem Farias</title>
-<style>
-:root{--navy:#172b46;--ink:#111820;--muted:#667487;--line:#dfe3e7}
-*{box-sizing:border-box}html{min-height:100%;background:#f7f8f9}
-body{margin:0;padding:4px 0;background:#f7f8f9;color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5}
-a{text-decoration:none;color:inherit}
-.shell{width:calc(100% - 10px);max-width:600px;margin:0 auto;padding:9px;border:1px solid #dfe3e7;border-radius:17px;background:#fff;min-height:calc(100vh - 8px);display:flex;flex-direction:column}
-.top{background:var(--navy);color:white;border-radius:10px;overflow:hidden}
-.nav{min-height:48px;margin:0 9px;padding:0 0 8px;border-bottom:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:space-between;gap:10px}
-.brand{font-size:13px;font-weight:700;white-space:nowrap}
-.navlinks{display:flex;gap:12px;align-items:center}
-.navlinks a{font-size:12px;font-weight:600;color:#fff}
-.hero{padding:17px 12px 19px;display:flex;align-items:center;gap:17px;min-height:164px}
-.profile-photo{width:112px;height:112px;flex:0 0 112px;object-fit:cover;border-radius:50%;border:3px solid #fff;background:#e8edf2}
-.hero-copy{min-width:0}
-.hero h1{font-size:25px;line-height:1.2;margin:0 0 7px;font-weight:700}
-.role{font-size:16px;color:#e4ebf3;margin:0 0 7px}
-.keywords{font-size:14px;color:#fff;margin:0 0 6px}
-.summary{font-size:14px;color:#f1f4f8;margin:0 0 8px}
-.tags{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
-.tag{display:inline-block;padding:3px 9px;border-radius:12px;font-size:12px;font-weight:600;line-height:1.3}
-.blue{background:#123e79;color:#a9d2ff}.green{background:#124b36;color:#69e4b0}.gray{background:#405168;color:#fff}
-.cards{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;row-gap:20px;padding:20px 9px 22px;flex:1}
-.card{display:block;min-width:0}
-.ico{display:block;height:23px;font-size:19px;line-height:23px;color:#101820}
-.card h2{font-size:16px;font-weight:600;margin:3px 0 3px;color:#111}
-.card p{font-size:14px;color:#667487;margin:0;line-height:1.45}
-.wide{grid-column:1/-1}
-.footer{background:#f1f2f3;border-radius:6px;text-align:center;color:#66717d;padding:7px 8px;font-size:12px;line-height:1.35}
-.footer a{color:#66717d}
-.lang{font-size:11px;color:#dce7f2;margin-left:8px;white-space:nowrap}
-.lang a{color:#fff}
-.content-area{padding:24px 12px;flex:1}
-.content-area h1{font-size:30px;color:var(--navy)}
-@media(max-width:480px){
- .nav{gap:7px}.brand{font-size:12px}.navlinks{gap:8px}.navlinks a{font-size:11px}
- .hero{gap:12px;padding:15px 9px;min-height:150px}
- .profile-photo{width:88px;height:88px;flex-basis:88px}
- .hero h1{font-size:21px}.role{font-size:14px}.keywords{font-size:12px}.summary{font-size:12px}
- .tag{font-size:11px;padding:3px 7px}
- .cards{column-gap:14px;row-gap:18px;padding:18px 7px 20px}
- .card h2{font-size:15px}.card p{font-size:13px}
- .footer{font-size:10px}
-}
-@media(max-width:350px){.hero{align-items:flex-start}.profile-photo{width:72px;height:72px;flex-basis:72px}.hero h1{font-size:19px}.navlinks{gap:6px}.navlinks a{font-size:10px}}
-</style>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}"> 
 </head>
 <body><div class="shell">
 {% unless page.url == '/en/' or page.url == '/pt/' %}
