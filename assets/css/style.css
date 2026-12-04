@@ -227,16 +227,6 @@ a {
   color: #fff;
 }
 
-.content-area {
-  padding: 24px 12px;
-  flex: 1;
-}
-
-.content-area h1 {
-  font-size: 30px;
-  color: var(--navy);
-}
-
 @media (max-width: 480px) {
   .nav {
     gap: 7px;

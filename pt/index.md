@@ -98,6 +98,6 @@ title: "Início"
 	  </svg>
     </span>
     <h2>Templates & Recursos</h2>
-    <p>Scripts MATLAB, modelos Simulink, templates LaTeX, planilhas e outros materiais reutilizáveis.</p>
+    <p>Scripts MATLAB e Python, modelos Simulink, Códigos C, templates LaTeX, planilhas e outros materiais reutilizáveis.</p>
   </a>
 </main>
