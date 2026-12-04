@@ -1,6 +1,6 @@
 ---
 title: "Exemplo de template 03 [PT]"
-lang: en
+lang: pt
 summary: "Um ponto de partida para documentar recursos reutilizáveis."
 category: "MATLAB"
 date: 2026-12-04
