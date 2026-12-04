@@ -17,22 +17,6 @@ title: "Home"
     <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
     <div class="hero-copy">
       <h1>Arllem Farias</h1>
-      <p class="hero-role">Computer Engineer | PhD Student</p>
-      <p class="hero-keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
-      <p class="hero-summary">Academic portfolio, research projects and technical resources.</p>
-      <div class="hero-tags">
-        <span class="tag tag-blue">MATLAB/Simulink</span>
-        <span class="tag tag-green">Python</span>
-        <span class="tag tag-cyan">C/C++</span>
-        <span class="tag tag-gray">LaTeX</span>
-      </div>
-    </div>
-  </section>
-<!--
-  <section class="hero">
-    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
-    <div class="hero-copy">
-      <h1>Arllem Farias</h1>
       <p class="role">Computer Engineer | PhD Student</p>
       <p class="keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
       <p class="summary">Academic portfolio, research projects and technical resources.</p>
@@ -48,7 +32,7 @@ title: "Home"
 	  -->
       </div>
     </div>
-  </section> -->
+  </section>
 </header>
 
 <main class="cards">
