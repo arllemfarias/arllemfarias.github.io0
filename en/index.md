@@ -21,9 +21,15 @@ title: "Home"
       <p class="keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
       <p class="summary">Academic portfolio, research projects and technical resources.</p>
       <div class="tags">
+	    <a class="tag blue">MATLAB/Simulink</a>
+		<a class="tag green">Python</a>
+		<a class="tag cyan">C/C++</a>
+		<a class="tag gray">LaTeX</a>
+	  <!--
         <a class="tag blue" href="/en/research/">Research</a>
         <a class="tag green" href="/en/projects/">Projects</a>
         <a class="tag gray" href="/en/templates/">Open Resources</a>
+	  -->
       </div>
     </div>
   </section>
@@ -75,20 +81,10 @@ title: "Home"
   <!-- Tutorials: https://lucide.dev/icons/book-open -->
   <a class="card" href="/en/tutorials/">
     <span class="ico">
-	
 	  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open preview-icon" aria-hidden="true">
 	    <path d="M12 5v16"/>
 		<path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/>
-	  </svg>
-	
-	<!--
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 7v14"/>
-        <path d="M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13"/>
-        <path d="M3 18a2 2 0 0 0 2 2h3a4 4 0 0 1 4 2 4 4 0 0 1 4-2h3a2 2 0 0 0 2-2"/>
-      </svg>
-	  -->
-	  
+	  </svg>	  
     </span>
     <h2>Tutorials</h2>
     <p>Technical guides and documentation</p>
@@ -97,21 +93,13 @@ title: "Home"
   <!-- Templates: https://lucide.dev/icons/box -->
   <a class="card wide" href="/en/templates/">
     <span class="ico">
-	
 	  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box preview-icon" aria-hidden="true">
 	    <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
 		<path d="m3.3 7 8.7 5 8.7-5"/>
 		<path d="M12 22V12"/>
 	  </svg>
-<!--	
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9z"/>
-        <path d="m12 12 8.5-4.5"/>
-        <path d="M12 12 3.5 7.5"/>
-        <path d="M12 21v-9"/>
-      </svg> -->
     </span>
     <h2>Templates & Resources</h2>
-    <p>MATLAB scripts, Simulink models, LaTeX templates, spreadsheets and other reusable materials.</p>
+    <p>MATLAB and Python scripts, Simulink models, C codes, LaTeX templates, spreadsheets and other reusable materials.</p>
   </a>
 </main>
