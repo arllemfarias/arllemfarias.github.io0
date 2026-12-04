@@ -17,7 +17,7 @@ title: "Home"
   </div>
 
   <section class="hero">
-    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
+    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile portrait (placeholder)">
     <div class="hero-copy">
       <h1>Arllem Farias</h1>
       <p class="role">Computer Engineer | PhD Student</p>
