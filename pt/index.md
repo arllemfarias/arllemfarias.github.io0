@@ -17,7 +17,7 @@ title: "Início"
   </div>
 
   <section class="hero">
-    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Retrato genérico de perfil (espaço reservado)">
+    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Minha foto de perfil">
     <div class="hero-copy">
       <h1>Arllem Farias</h1>
       <p class="role">Engenheiro de Computação | Estudante de Doutorado</p>
