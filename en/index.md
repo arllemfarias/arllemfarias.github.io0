@@ -7,47 +7,31 @@ translation_pt: /pt/
 translation_en: /en/
 ---
 <section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">ACADEMIC PORTFOLIO · ENGINEERING · RESEARCH</p>
-    <h1>Arllem <span>Farias</span></h1>
-    <p class="hero-role">Electrical Engineer · PhD Researcher</p>
-    <p class="hero-summary">Research in control systems, fault diagnosis and fault-tolerant control, with applications to energy systems and PEM fuel cells.</p>
-    <div class="hero-actions">
-      <a class="button button-primary" href="{{ '/en/about/' | relative_url }}">About me</a>
-      <a class="button button-outline" href="https://github.com/arllemfarias">GitHub profile ↗</a>
-    </div>
-  </div>
-  <aside class="hero-note">
-    <div class="note-label">CURRENT RESEARCH</div>
-    <h2>Intelligent control for PEM fuel cell systems</h2>
-    <p>Hybrid LPV-learning approaches for fault diagnosis and fault-tolerant control of the air supply subsystem.</p>
-    <div class="note-rule"></div>
-    <span class="note-meta">Control · Estimation · Diagnostics</span>
-  </aside>
-</section>
-
-<section class="intro-section">
-  <div class="section-heading">
-    <p class="eyebrow">WELCOME</p>
-    <h2>Research, engineering<br>and shared knowledge.</h2>
-  </div>
-  <div class="intro-text">
-    <p>Welcome to my academic and technical portfolio. This website brings together my education, research activities, projects, scientific publications and practical resources.</p>
-    <p>Here you will also find tutorials, code examples and reusable templates related to control engineering, modeling, simulation and embedded systems.</p>
+  <h1>Arllem Farias</h1>
+  <p class="hero-role">Electrical Engineer | PhD Researcher</p>
+  <p class="hero-keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
+  <p class="hero-summary">Academic portfolio, research projects and technical resources.</p>
+  <div class="hero-tags">
+    <a class="tag tag-blue" href="{{ '/en/research/' | relative_url }}">Research</a>
+    <a class="tag tag-green" href="{{ '/en/projects/' | relative_url }}">Projects</a>
+    <a class="tag tag-gray" href="{{ '/en/templates/' | relative_url }}">Open Resources</a>
   </div>
 </section>
 
-<section class="areas-section">
-  <p class="eyebrow">EXPLORE</p>
-  <div class="area-grid">
-    <a class="area-card" href="{{ '/en/research/' | relative_url }}"><span class="card-number">01</span><span class="card-icon">⌁</span><h3>Research</h3><p>Research interests, academic work and publications.</p><span class="card-link">Explore research →</span></a>
-    <a class="area-card" href="{{ '/en/projects/' | relative_url }}"><span class="card-number">02</span><span class="card-icon">▧</span><h3>Projects</h3><p>Engineering projects, implementations and experiments.</p><span class="card-link">Browse projects →</span></a>
-    <a class="area-card" href="{{ '/en/tutorials/' | relative_url }}"><span class="card-number">03</span><span class="card-icon">≡</span><h3>Tutorials</h3><p>Step-by-step technical guides and documentation.</p><span class="card-link">Read tutorials →</span></a>
-    <a class="area-card" href="{{ '/en/templates/' | relative_url }}"><span class="card-number">04</span><span class="card-icon">▤</span><h3>Templates</h3><p>Reusable scripts, models, documents and resources.</p><span class="card-link">View resources →</span></a>
-  </div>
-</section>
-
-<section class="bottom-callout">
-  <div><p class="eyebrow">LET'S CONNECT</p><h2>Ideas become valuable<br>when knowledge is shared.</h2></div>
-  <a class="button button-light" href="{{ '/en/about/' | relative_url }}">More about my work →</a>
+<section class="quick-links" aria-label="Explore the website">
+  <a class="quick-card" href="{{ '/en/about/' | relative_url }}">
+    <span class="quick-icon">♙</span><h2>About me</h2><p>Biography and education</p>
+  </a>
+  <a class="quick-card" href="{{ '/en/research/' | relative_url }}">
+    <span class="quick-icon">♙</span><h2>Research</h2><p>Research interests and publications</p>
+  </a>
+  <a class="quick-card" href="{{ '/en/projects/' | relative_url }}">
+    <span class="quick-icon">♧</span><h2>Projects</h2><p>Technical projects and repositories</p>
+  </a>
+  <a class="quick-card" href="{{ '/en/tutorials/' | relative_url }}">
+    <span class="quick-icon">▢</span><h2>Tutorials</h2><p>Technical guides and documentation</p>
+  </a>
+  <a class="quick-card quick-wide" href="{{ '/en/templates/' | relative_url }}">
+    <span class="quick-icon">▣</span><h2>Templates &amp; Resources</h2><p>MATLAB scripts, Simulink models, LaTeX templates, spreadsheets and other reusable materials.</p>
+  </a>
 </section>

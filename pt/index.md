@@ -7,47 +7,31 @@ translation_en: /en/
 translation_pt: /pt/
 ---
 <section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">PORTFÓLIO ACADÊMICO · ENGENHARIA · PESQUISA</p>
-    <h1>Arllem <span>Farias</span></h1>
-    <p class="hero-role">Engenheiro Eletricista · Pesquisador de Doutorado</p>
-    <p class="hero-summary">Pesquisa em sistemas de controle, diagnóstico de falhas e controle tolerante a falhas, com aplicações em sistemas de energia e células a combustível PEM.</p>
-    <div class="hero-actions">
-      <a class="button button-primary" href="{{ '/pt/about/' | relative_url }}">Sobre mim</a>
-      <a class="button button-outline" href="https://github.com/arllemfarias">Perfil no GitHub ↗</a>
-    </div>
-  </div>
-  <aside class="hero-note">
-    <div class="note-label">PESQUISA ATUAL</div>
-    <h2>Controle inteligente de sistemas de células a combustível PEM</h2>
-    <p>Abordagens híbridas LPV-learning para diagnóstico e controle tolerante a falhas do subsistema de suprimento de ar.</p>
-    <div class="note-rule"></div>
-    <span class="note-meta">Controle · Estimação · Diagnóstico</span>
-  </aside>
-</section>
-
-<section class="intro-section">
-  <div class="section-heading">
-    <p class="eyebrow">BOAS-VINDAS</p>
-    <h2>Pesquisa, engenharia<br>e compartilhamento.</h2>
-  </div>
-  <div class="intro-text">
-    <p>Bem-vindo ao meu portfólio acadêmico e técnico. Este site reúne minha formação, atividades de pesquisa, projetos, publicações científicas e recursos práticos.</p>
-    <p>Você também encontrará tutoriais, exemplos de código e templates reutilizáveis relacionados à engenharia de controle, modelagem, simulação e sistemas embarcados.</p>
+  <h1>Arllem Farias</h1>
+  <p class="hero-role">Engenheiro Eletricista | Pesquisador de Doutorado</p>
+  <p class="hero-keywords">Sistemas de Controle · Diagnóstico de Falhas · Células a Combustível PEM · Sistemas Embarcados</p>
+  <p class="hero-summary">Portfólio acadêmico, projetos de pesquisa e recursos técnicos.</p>
+  <div class="hero-tags">
+    <a class="tag tag-blue" href="{{ '/pt/research/' | relative_url }}">Pesquisa</a>
+    <a class="tag tag-green" href="{{ '/pt/projects/' | relative_url }}">Projetos</a>
+    <a class="tag tag-gray" href="{{ '/pt/templates/' | relative_url }}">Recursos Abertos</a>
   </div>
 </section>
 
-<section class="areas-section">
-  <p class="eyebrow">EXPLORE</p>
-  <div class="area-grid">
-    <a class="area-card" href="{{ '/pt/research/' | relative_url }}"><span class="card-number">01</span><span class="card-icon">⌁</span><h3>Pesquisa</h3><p>Interesses de pesquisa, trabalhos acadêmicos e publicações.</p><span class="card-link">Conheça as pesquisas →</span></a>
-    <a class="area-card" href="{{ '/pt/projects/' | relative_url }}"><span class="card-number">02</span><span class="card-icon">▧</span><h3>Projetos</h3><p>Projetos de engenharia, implementações e experimentos.</p><span class="card-link">Explorar projetos →</span></a>
-    <a class="area-card" href="{{ '/pt/tutorials/' | relative_url }}"><span class="card-number">03</span><span class="card-icon">≡</span><h3>Tutoriais</h3><p>Guias técnicos passo a passo e documentação.</p><span class="card-link">Ler tutoriais →</span></a>
-    <a class="area-card" href="{{ '/pt/templates/' | relative_url }}"><span class="card-number">04</span><span class="card-icon">▤</span><h3>Templates</h3><p>Scripts, modelos, documentos e recursos reutilizáveis.</p><span class="card-link">Ver recursos →</span></a>
-  </div>
-</section>
-
-<section class="bottom-callout">
-  <div><p class="eyebrow">VAMOS CONVERSAR</p><h2>Ideias ganham valor<br>quando o conhecimento é compartilhado.</h2></div>
-  <a class="button button-light" href="{{ '/pt/about/' | relative_url }}">Conheça meu trabalho →</a>
+<section class="quick-links" aria-label="Explore o site">
+  <a class="quick-card" href="{{ '/pt/about/' | relative_url }}">
+    <span class="quick-icon">♙</span><h2>Sobre mim</h2><p>Biografia e formação acadêmica</p>
+  </a>
+  <a class="quick-card" href="{{ '/pt/research/' | relative_url }}">
+    <span class="quick-icon">♙</span><h2>Pesquisa</h2><p>Interesses de pesquisa e publicações</p>
+  </a>
+  <a class="quick-card" href="{{ '/pt/projects/' | relative_url }}">
+    <span class="quick-icon">♧</span><h2>Projetos</h2><p>Projetos técnicos e repositórios</p>
+  </a>
+  <a class="quick-card" href="{{ '/pt/tutorials/' | relative_url }}">
+    <span class="quick-icon">▢</span><h2>Tutoriais</h2><p>Guias técnicos e documentação</p>
+  </a>
+  <a class="quick-card quick-wide" href="{{ '/pt/templates/' | relative_url }}">
+    <span class="quick-icon">▣</span><h2>Templates &amp; Recursos</h2><p>Scripts MATLAB, modelos Simulink, templates LaTeX, planilhas e outros materiais reutilizáveis.</p>
+  </a>
 </section>
