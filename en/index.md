@@ -37,11 +37,10 @@ title: "Home"
       <p class="keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
       <p class="summary">Academic portfolio, research projects and technical resources.</p>
       <div class="tags">
-	    <a class="tag tag-blue">MATLAB/Simulink</a>
-		<a class="tag tag-green">Python</a>
-		<a class="tag tag-cyan">C/C++</a>
-		<a class="tag tag-gray">LaTeX</a>
-	  <!--
+	    <a class="tag blue">MATLAB/Simulink</a>
+		<a class="tag green">Python</a>
+		<a class="tag cyan">C/C++</a>
+		<a class="tag gray">LaTeX</a>
         <a class="tag blue" href="/en/research/">Research</a>
         <a class="tag green" href="/en/projects/">Projects</a>
         <a class="tag gray" href="/en/templates/">Open Resources</a>
