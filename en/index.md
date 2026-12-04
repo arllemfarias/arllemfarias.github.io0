@@ -33,7 +33,7 @@ title: "Home"
   </section>
 </header>
 
-<main class="cards" markdown="1">
+<main class="cards">
 
   <!-- About: https://lucide.dev/icons/user-round -->
   <a class="card" href="/en/about/">
