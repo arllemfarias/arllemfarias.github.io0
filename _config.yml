@@ -1,0 +1,49 @@
+title: "Arllem Farias"
+description: "Academic portfolio, research, projects and technical resources."
+url: "https://arllemfarias.github.io"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+
+permalink: pretty
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+  tutorials:
+    output: true
+    permalink: /tutorials/:name/
+  templates:
+    output: true
+    permalink: /templates/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: item
+  - scope:
+      path: ""
+      type: tutorials
+    values:
+      layout: item
+  - scope:
+      path: ""
+      type: templates
+    values:
+      layout: item
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - "*.zip"

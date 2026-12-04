@@ -1,0 +1,36 @@
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="{{ '/' | append: page.lang | append: '/' | relative_url }}" aria-label="Arllem Farias home">
+      <span class="brand-mark">AF</span>
+      <span class="brand-name">Arllem Farias</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="sr-only">Open navigation</span><span></span><span></span><span></span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      {% assign lang = page.lang | default: "en" %}
+      {% if lang == "pt" %}
+        <a href="{{ '/pt/' | relative_url }}">Início</a>
+        <a href="{{ '/pt/about/' | relative_url }}">Sobre</a>
+        <a href="{{ '/pt/research/' | relative_url }}">Pesquisa</a>
+        <a href="{{ '/pt/projects/' | relative_url }}">Projetos</a>
+        <a href="{{ '/pt/tutorials/' | relative_url }}">Tutoriais</a>
+        <a href="{{ '/pt/templates/' | relative_url }}">Templates</a>
+      {% else %}
+        <a href="{{ '/en/' | relative_url }}">Home</a>
+        <a href="{{ '/en/about/' | relative_url }}">About</a>
+        <a href="{{ '/en/research/' | relative_url }}">Research</a>
+        <a href="{{ '/en/projects/' | relative_url }}">Projects</a>
+        <a href="{{ '/en/tutorials/' | relative_url }}">Tutorials</a>
+        <a href="{{ '/en/templates/' | relative_url }}">Templates</a>
+      {% endif %}
+      <div class="language-switch" aria-label="Language">
+        {% if lang == "pt" %}
+          <a href="{{ page.translation_en | default: '/en/' | relative_url }}">EN</a><span aria-hidden="true">/</span><strong>PT</strong>
+        {% else %}
+          <strong>EN</strong><span aria-hidden="true">/</span><a href="{{ page.translation_pt | default: '/pt/' | relative_url }}">PT</a>
+        {% endif %}
+      </div>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,15 @@
+---
+title: "Example project"
+lang: en
+summary: "A starting point for documenting an engineering project."
+category: "Engineering"
+date: 2026-12-03
+---
+
+## Overview
+
+Describe the motivation, objectives, methodology and results.
+
+## Resources
+
+- [Source code](https://github.com/)
