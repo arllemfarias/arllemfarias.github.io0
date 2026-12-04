@@ -1,37 +1,19 @@
 ---
 layout: default
 lang: pt
-title: Início
-description: Portfólio acadêmico, pesquisas, projetos e recursos técnicos de Arllem Farias.
-translation_en: /en/
-translation_pt: /pt/
+title: "Início"
 ---
-<section class="hero">
-  <h1>Arllem Farias</h1>
-  <p class="hero-role">Engenheiro Eletricista | Pesquisador de Doutorado</p>
-  <p class="hero-keywords">Sistemas de Controle · Diagnóstico de Falhas · Células a Combustível PEM · Sistemas Embarcados</p>
-  <p class="hero-summary">Portfólio acadêmico, projetos de pesquisa e recursos técnicos.</p>
-  <div class="hero-tags">
-    <a class="tag tag-blue" href="{{ '/pt/research/' | relative_url }}">Pesquisa</a>
-    <a class="tag tag-green" href="{{ '/pt/projects/' | relative_url }}">Projetos</a>
-    <a class="tag tag-gray" href="{{ '/pt/templates/' | relative_url }}">Recursos Abertos</a>
+<header class="top">
+  <div class="nav">
+    <a class="brand" href="/pt/">ARLLEM FARIAS</a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="/pt/">Início</a><a href="/pt/research/">Pesquisa</a><a href="/pt/templates/">Recursos</a><span class="lang"><a href="/en/">EN</a> / <a href="/pt/">PT</a></span></nav>
   </div>
-</section>
-
-<section class="quick-links" aria-label="Explore o site">
-  <a class="quick-card" href="{{ '/pt/about/' | relative_url }}">
-    <span class="quick-icon">♙</span><h2>Sobre mim</h2><p>Biografia e formação acadêmica</p>
-  </a>
-  <a class="quick-card" href="{{ '/pt/research/' | relative_url }}">
-    <span class="quick-icon">♙</span><h2>Pesquisa</h2><p>Interesses de pesquisa e publicações</p>
-  </a>
-  <a class="quick-card" href="{{ '/pt/projects/' | relative_url }}">
-    <span class="quick-icon">♧</span><h2>Projetos</h2><p>Projetos técnicos e repositórios</p>
-  </a>
-  <a class="quick-card" href="{{ '/pt/tutorials/' | relative_url }}">
-    <span class="quick-icon">▢</span><h2>Tutoriais</h2><p>Guias técnicos e documentação</p>
-  </a>
-  <a class="quick-card quick-wide" href="{{ '/pt/templates/' | relative_url }}">
-    <span class="quick-icon">▣</span><h2>Templates &amp; Recursos</h2><p>Scripts MATLAB, modelos Simulink, templates LaTeX, planilhas e outros materiais reutilizáveis.</p>
-  </a>
-</section>
+  <section class="hero">
+    <img class="profile-photo" src="/assets/images/default-profile.png" alt="Generic profile placeholder portrait">
+    <div class="hero-copy">
+      <h1>Arllem Farias</h1><p class="role">Engenheiro Eletricista | Pesquisador de Doutorado</p><p class="keywords">Sistemas de Controle · Diagnóstico de Falhas · Células a Combustível PEM · Sistemas Embarcados</p>
+      <p class="summary">Portfólio acadêmico, projetos de pesquisa e recursos técnicos.</p><div class="tags"><a class="tag blue" href="/pt/research/">Pesquisa</a><a class="tag green" href="/pt/projects/">Projetos</a><a class="tag gray" href="/pt/templates/">Recursos Abertos</a></div>
+    </div>
+  </section>
+</header>
+<main class="cards"><a class="card " href="/pt/about/"><span class="ico">♙</span><h2>Sobre mim</h2><p>Biografia e formação</p></a><a class="card " href="/pt/research/"><span class="ico">♙</span><h2>Pesquisa</h2><p>Interesses de pesquisa e publicações</p></a><a class="card " href="/pt/projects/"><span class="ico">♧</span><h2>Projetos</h2><p>Projetos técnicos e repositórios</p></a><a class="card " href="/pt/tutorials/"><span class="ico">▢</span><h2>Tutoriais</h2><p>Guias técnicos e documentação</p></a><a class="card wide" href="/pt/templates/"><span class="ico">▣</span><h2>Templates & Recursos</h2><p>Scripts MATLAB, modelos Simulink, templates LaTeX, planilhas e outros materiais reutilizáveis.</p></a></main>
