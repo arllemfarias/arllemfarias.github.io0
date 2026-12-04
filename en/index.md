@@ -6,14 +6,99 @@ title: "Home"
 <header class="top">
   <div class="nav">
     <a class="brand" href="/en/">ARLLEM FARIAS</a>
-    <nav class="navlinks" aria-label="Main navigation"><a href="/en/">Home</a><a href="/en/research/">Research</a><a href="/en/templates/">Resources</a><span class="lang"><a href="/en/">EN</a> / <a href="/pt/">PT</a></span></nav>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="/en/">Home</a>
+      <a href="/en/research/">Research</a>
+      <a href="/en/templates/">Resources</a>
+      <span class="lang"><a href="/en/">EN</a> / <a href="/pt/">PT</a></span>
+    </nav>
   </div>
   <section class="hero">
     <img class="profile-photo" src="/assets/images/default-profile.png" alt="Generic profile placeholder portrait">
     <div class="hero-copy">
-      <h1>Arllem Farias</h1><p class="role">Electrical Engineer | PhD Researcher</p><p class="keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
-      <p class="summary">Academic portfolio, research projects and technical resources.</p><div class="tags"><a class="tag blue" href="/en/research/">Research</a><a class="tag green" href="/en/projects/">Projects</a><a class="tag gray" href="/en/templates/">Open Resources</a></div>
+      <h1>Arllem Farias</h1>
+      <p class="role">Electrical Engineer | PhD Researcher</p>
+      <p class="keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
+      <p class="summary">Academic portfolio, research projects and technical resources.</p>
+      <div class="tags">
+        <a class="tag blue" href="/en/research/">Research</a>
+        <a class="tag green" href="/en/projects/">Projects</a>
+        <a class="tag gray" href="/en/templates/">Open Resources</a>
+      </div>
     </div>
   </section>
 </header>
-<main class="cards"><a class="card " href="/en/about/"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span><h2>About me</h2><p>Biography and education</p></a><a class="card " href="/en/research/"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12V6a3 3 0 0 1 6 0v6"/></svg></span><h2>Research</h2><p>Research interests and publications</p></a><a class="card " href="/en/projects/"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13 8 15l2 2"/><path d="m14 13 2 2-2 2"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 4.1A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg></span><h2>Projects</h2><p>Technical projects and repositories</p></a><a class="card " href="/en/tutorials/"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13"/><path d="M3 18a2 2 0 0 0 2 2h3a4 4 0 0 1 4 2 4 4 0 0 1 4-2h3a2 2 0 0 0 2-2"/></svg></span><h2>Tutorials</h2><p>Technical guides and documentation</p></a><a class="card wide" href="/en/templates/"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9z"/><path d="m12 12 8.5-4.5"/><path d="M12 12 3.5 7.5"/><path d="M12 21v-9"/></svg></span><h2>Templates & Resources</h2><p>MATLAB scripts, Simulink models, LaTeX templates, spreadsheets and other reusable materials.</p></a></main>
+
+<main class="cards">
+  <a class="card" href="/en/about/">
+    <span class="ico">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="8" r="5"/>
+        <path d="M20 21a8 8 0 0 0-16 0"/>
+      </svg>
+    </span>
+    <h2>About me</h2>
+    <p>Biography and education</p>
+  </a>
+
+  <a class="card" href="/en/research/">
+    <span class="ico">
+	  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-microscope preview-icon">
+	    <path d="M6 18h8"/>
+		<path d="M3 22h18"/>
+		<path d="M14 22a7 7 0 1 0 0-14h-1"/>
+		<path d="M9 14h2"/>
+		<path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/>
+		<path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/>
+	</svg>
+	<!--
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 18h8"/>
+        <path d="M3 22h18"/>
+        <path d="M14 22a7 7 0 1 0 0-14h-1"/>
+        <path d="M9 14h2"/>
+        <path d="M9 12V6a3 3 0 0 1 6 0v6"/>
+      </svg>
+    </span>
+	-->
+    <h2>Research</h2>
+    <p>Research interests and publications</p>
+  </a>
+
+  <a class="card" href="/en/projects/">
+    <span class="ico">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M10 13 8 15l2 2"/>
+        <path d="m14 13 2 2-2 2"/>
+        <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 4.1A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/>
+      </svg>
+    </span>
+    <h2>Projects</h2>
+    <p>Technical projects and repositories</p>
+  </a>
+
+  <a class="card" href="/en/tutorials/">
+    <span class="ico">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 7v14"/>
+        <path d="M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13"/>
+        <path d="M3 18a2 2 0 0 0 2 2h3a4 4 0 0 1 4 2 4 4 0 0 1 4-2h3a2 2 0 0 0 2-2"/>
+      </svg>
+    </span>
+    <h2>Tutorials</h2>
+    <p>Technical guides and documentation</p>
+  </a>
+
+  <a class="card wide" href="/en/templates/">
+    <span class="ico">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9z"/>
+        <path d="m12 12 8.5-4.5"/>
+        <path d="M12 12 3.5 7.5"/>
+        <path d="M12 21v-9"/>
+      </svg>
+    </span>
+    <h2>Templates & Resources</h2>
+    <p>MATLAB scripts, Simulink models, LaTeX templates, spreadsheets and other reusable materials.</p>
+  </a>
+</main>
