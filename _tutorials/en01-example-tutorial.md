@@ -1,5 +1,5 @@
 ---
-title: "Example tutorial"
+title: "Example tutorial 01 [EN]"
 lang: en
 summary: "A starting point for a technical tutorial."
 category: "Control systems"
