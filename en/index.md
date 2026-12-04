@@ -13,6 +13,22 @@ title: "Home"
       <span class="lang"><a href="/en/">EN</a> / <a href="/pt/">PT</a></span>
     </nav>
   </div>
+	<section class="hero">
+	  <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
+	  <div class="hero-copy">
+		<h1>Arllem Farias</h1>
+		<p class="hero-role">Computer Engineer | PhD Student</p>
+		<p class="hero-keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
+		<p class="hero-summary">Academic portfolio, research projects and technical resources.</p>
+		<div class="hero-tags">
+		  <span class="tag tag-blue">MATLAB/Simulink</span>
+		  <span class="tag tag-green">Python</span>
+		  <span class="tag tag-cyan">C/C++</span>
+		  <span class="tag tag-gray">LaTeX</span>
+		</div>
+	  </div>
+	</section>
+<!--
   <section class="hero">
     <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
     <div class="hero-copy">
@@ -29,10 +45,10 @@ title: "Home"
         <a class="tag blue" href="/en/research/">Research</a>
         <a class="tag green" href="/en/projects/">Projects</a>
         <a class="tag gray" href="/en/templates/">Open Resources</a>
-	  -->
-      </div>
+    </div>
     </div>
   </section>
+-->
 </header>
 
 <main class="cards">
