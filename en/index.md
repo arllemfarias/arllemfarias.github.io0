@@ -13,21 +13,21 @@ title: "Home"
       <span class="lang"><a href="/en/">EN</a> / <a href="/pt/">PT</a></span>
     </nav>
   </div>
-	<section class="hero">
-	  <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
-	  <div class="hero-copy">
-		<h1>Arllem Farias</h1>
-		<p class="hero-role">Computer Engineer | PhD Student</p>
-		<p class="hero-keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
-		<p class="hero-summary">Academic portfolio, research projects and technical resources.</p>
-		<div class="hero-tags">
-		  <a class="tag tag-blue">MATLAB/Simulink</a>
-		  <a class="tag tag-green">Python</a>
-		  <a class="tag tag-cyan">C/C++</a>
-		  <a class="tag tag-gray">LaTeX</a>
-		</div>
+  <section class="hero">
+    <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
+    <div class="hero-copy">
+  	  <h1>Arllem Farias</h1>
+	  <p class="hero-role">Computer Engineer | PhD Student</p>
+	  <p class="hero-keywords">Control Systems · Fault Diagnosis · PEM Fuel Cells · Embedded Systems</p>
+	  <p class="hero-summary">Academic portfolio, research projects and technical resources.</p>
+	  <div class="hero-tags">
+	    <a class="tag blue">MATLAB/Simulink</a>
+	    <a class="tag green">Python</a>
+	    <a class="tag cyan">C/C++</a>
+	    <a class="tag gray">LaTeX</a>
 	  </div>
-	</section>
+    </div>
+  </section>
 <!--
   <section class="hero">
     <img class="profile-photo" src="/assets/images/my-photo.png" alt="Generic profile placeholder portrait">
